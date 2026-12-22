@@ -19,7 +19,7 @@ const aplicaciones = [
     },
     {
         id: "music-free",
-        nombre: "MUSIC FREE",
+        nombre: "REPRODUCTOR MP3",
         categoria: "Multimedia",
         version: "1.0",
         descripcion: "Aplicación de música para reproducir musica",
