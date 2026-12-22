@@ -23,7 +23,7 @@ const aplicaciones = [
         categoria: "Multimedia",
         version: "1.0",
         descripcion: "Aplicación de música para dispositivos Android.",
-        imagen: "./music.png",
+        imagen: "./log.png",
         plataformas: ["Android"],
         formato: "APK",
         licencia: "Gratis",
