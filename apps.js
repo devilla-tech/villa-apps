@@ -34,5 +34,20 @@ const aplicaciones = [
                 url: "https://github.com/devilla-tech/DEVtools/releases/download/V1.0/MUSIC.FREE.V1.0.apk"
             }
         ]
-    }
+    },
+    {
+    id: "docvex-web",
+    nombre: "DOCVEX Web",
+    categoria: "Productividad",
+    version: "1.0",
+    descripcion: "Herramientas PDF directamente desde tu navegador.",
+    imagen: "./web.png",
+    plataformas: ["Web"],
+    formato: "Web / PWA",
+    licencia: "Gratis",
+
+    web: "https://devilla-tech.github.io/docvex-web/",
+
+    descargas: []
+}
 ];
