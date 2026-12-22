@@ -5,33 +5,25 @@ const aplicaciones = [
         categoria: "Productividad",
         version: "1.5",
         descripcion: "Herramientas para documentos PDF.",
-        imagen: "docvex.png",
-
-        plataformas: ["Windows", "Android"],
-
-        formato: "EXE / APK",
+        imagen: "./docvex.png",
+        plataformas: ["Windows"],
+        formato: "EXE",
         licencia: "Gratis",
         web: "",
-
         descargas: [
             {
                 texto: "Descargar para Windows",
                 url: "https://github.com/devilla-tech/villa-apps/releases/download/V1.5/DOCVEX_Setup_1.5.exe"
-            },
-            {
-                texto: "Descargar para Android",
-                url: ""
             }
         ]
-    }
-],,
+    },
     {
-        id: "nueva-app",
-        nombre: "Mi nueva aplicación",
-        categoria: "Utilidades",
+        id: "music-free",
+        nombre: "MUSIC FREE",
+        categoria: "Multimedia",
         version: "1.0",
-        descripcion: "Descripción de mi aplicación Android.",
-        imagen: "./nueva-app.png",
+        descripcion: "Aplicación de música para dispositivos Android.",
+        imagen: "./music.png",
         plataformas: ["Android"],
         formato: "APK",
         licencia: "Gratis",
