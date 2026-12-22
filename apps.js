@@ -16,11 +16,11 @@ const aplicaciones = [
         descargas: [
             {
                 texto: "Descargar para Windows",
-                url: "DOCVEX_Setup_1.5.exe"
+                url: "https://github.com/devilla-tech/villa-apps/releases/download/V1.5/DOCVEX_Setup_1.5.exe"
             },
             {
                 texto: "Descargar para Android",
-                url: "https://github.com/devilla-tech/villa-apps/releases/download/V1.5/DOCVEX_Setup_1.5.exe"
+                url: ""
             }
         ]
     }
