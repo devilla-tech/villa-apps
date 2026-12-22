@@ -46,7 +46,7 @@ const aplicaciones = [
     formato: "Web / PWA",
     licencia: "Gratis",
 
-    web: "https://devilla-tech.github.io/docvex-web/",
+    web: "https://devilla-tech.github.io/MP3-DOWNLOAD/",
 
     descargas: []
 }
