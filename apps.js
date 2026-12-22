@@ -49,5 +49,20 @@ const aplicaciones = [
     web: "https://devilla-tech.github.io/MP3-DOWNLOAD/",
 
     descargas: []
+},
+     {
+    id: "docvex-web",
+    nombre: "DOCVEX WEB",
+    categoria: "Productividad",
+    version: "1.0",
+    descripcion: "Herramientas para documentos PDF",
+    imagen: "./docvex.png",
+    plataformas: ["Web"],
+    formato: "Web / PWA",
+    licencia: "Gratis",
+
+    web: "https://devilla-tech.github.io/DOCVEX/",
+
+    descargas: []
 }
 ];
