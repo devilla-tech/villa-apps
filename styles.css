@@ -315,13 +315,15 @@ main {
 }
 
 .btn-web {
-    background: white;
-    color: var(--text);
-    border: 1px solid var(--border);
+    background: #087951;
+    color: #ffffff;
+    border: 1px solid #087951;
 }
 
 .btn-web:hover {
-    background: #f0f4f5;
+    background: #065e40;
+    border-color: #065e40;
+    color: #ffffff;
 }
 
 .app-actions {
