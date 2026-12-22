@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b2c">
+
+    <title>Villa Apps | Descargas</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+        <div class="container navbar">
+
+            <a href="#" class="brand">Villa<span>Apps</span></a>
+
+            <nav>
+                <a href="#aplicaciones">Aplicaciones</a>
+
+                <a href="https://www.youtube.com/@villa.ex3"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    YouTube
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="container" id="aplicaciones">
+
+        <section class="welcome">
+
+            <h1>Centro de descargas</h1>
+
+            <p>
+                Explora y descarga las aplicaciones desarrolladas
+                por Francisco Villa.
+            </p>
+
+        </section>
+
+        <!-- BUSCADOR -->
+
+        <section class="toolbar">
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Buscar una aplicación..."
+                aria-label="Buscar aplicaciones"
+            >
+
+            <div class="filters">
+
+                <button class="filter active" data-platform="Todas">
+                    Todas
+                </button>
+
+                <button class="filter" data-platform="Windows">
+                    Windows
+                </button>
+
+                <button class="filter" data-platform="Android">
+                    Android
+                </button>
+
+                <button class="filter" data-platform="Web">
+                    Web
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- APLICACIONES -->
+
+        <section class="catalog">
+
+            <div class="catalog-header">
+
+                <h2>Aplicaciones disponibles</h2>
+
+                <span id="results" aria-live="polite"></span>
+
+            </div>
+
+            <div id="apps" class="apps-grid"></div>
+
+        </section>
+
+    </main>
+
+    <!-- CREDITOS -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+                <strong>Villa Apps</strong>
+
+                <p>© 2026 · Desarrollado por Francisco Villa</p>
+            </div>
+
+            <a href="https://www.youtube.com/@villa.ex3"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="youtube">
+
+                Suscríbete a mi canal
+
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="apps.js"></script>
+<script src="catalogo.js"></script>
+</body>
+</html>
