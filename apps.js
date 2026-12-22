@@ -4,8 +4,10 @@ const aplicaciones = [
         nombre: "DOCVEX",
         categoria: "Productividad",
         version: "1.5",
+
         descripcion: "Herramienta para unir, dividir, comprimir, convertir y proteger documentos PDF.",
-        imagen: "assets/docvex.png",
+
+        imagen: "docvex.png",
 
         plataformas: ["Windows"],
 
@@ -17,7 +19,7 @@ const aplicaciones = [
         descargas: [
             {
                 texto: "Descargar para Windows",
-                url: "descargas/DOCVEX_Setup_1.5.exe"
+                url: "DOCVEX_Setup_1.5.exe"
             }
         ]
     }
