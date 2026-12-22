@@ -24,4 +24,23 @@ const aplicaciones = [
             }
         ]
     }
+],,
+    {
+        id: "nueva-app",
+        nombre: "Mi nueva aplicación",
+        categoria: "Utilidades",
+        version: "1.0",
+        descripcion: "Descripción de mi aplicación Android.",
+        imagen: "./nueva-app.png",
+        plataformas: ["Android"],
+        formato: "APK",
+        licencia: "Gratis",
+        web: "",
+        descargas: [
+            {
+                texto: "Descargar para Android",
+                url: "https://github.com/devilla-tech/DEVtools/releases/download/V1.0/MUSIC.FREE.V1.0.apk"
+            }
+        ]
+    }
 ];
