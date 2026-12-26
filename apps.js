@@ -65,4 +65,20 @@ const aplicaciones = [
 
     descargas: []
 }
+    {
+    id: "pixvex",
+    nombre: "PIXVEX",
+    categoria: "Productividad",
+    version: "1.0",
+    descripcion: "Convierte, comprime, recorta y edita imágenes fácilmente.",
+    imagen: "pixvex.png",
+
+    plataformas: ["Web"],
+    formato: "PWA",
+    licencia: "Gratis",
+
+    web: "https://devilla-tech.github.io/pixvex-web/",
+
+    descargas: []
+}
 ];
