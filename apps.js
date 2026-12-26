@@ -64,7 +64,7 @@ const aplicaciones = [
     web: "https://devilla-tech.github.io/DOCVEX/",
 
     descargas: []
-}
+},
     {
     id: "pixvex",
     nombre: "PIXVEX",
