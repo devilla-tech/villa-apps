@@ -80,5 +80,22 @@ const aplicaciones = [
     web: "https://devilla-tech.github.io/pixvex-web/",
 
     descargas: []
+},
+    {
+    id: "qrvex",
+    nombre: "QRVEX",
+    categoria: "Utilidades",
+    version: "1.0",
+    descripcion: "Genera, personaliza y escanea códigos QR de enlaces, textos, Wi-Fi, contactos y WhatsApp.",
+    imagen: "qrvex.png",
+
+    plataformas: ["Web"],
+
+    formato: "PWA",
+    licencia: "Gratis",
+
+    web: "https://devilla-tech.github.io/QRVEX/",
+
+    descargas: []
 }
 ];
